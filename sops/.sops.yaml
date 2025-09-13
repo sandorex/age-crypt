@@ -1,0 +1,8 @@
+keys:
+  - &key age13xnezyph93jvdpx2e0vlf59wyyux27y92r0tr3l7lv58xlfrxu8s2gxk9z
+
+creation_rules:
+  - path_regex: secret/.*
+    key_groups:
+      - age:
+          - *key

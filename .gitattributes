@@ -1,0 +1,2 @@
+age/secret/* filter=age diff=age
+sops/secret/* filter=sops diff=sops
